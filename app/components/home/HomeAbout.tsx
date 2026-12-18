@@ -1,0 +1,82 @@
+import Link from "next/link";
+
+const HIGHLIGHTS = [
+  "100% Authentic Bhadohi Weaving",
+  "Pure Silk & New Zealand Wool",
+  "Bespoke Custom Sizes & Shapes",
+  "Direct Factory & Manufacturer Rates",
+];
+
+export default function HomeAbout() {
+  return (
+    <section className="about-section overflow-hidden">
+      <div
+        className="about-bg"
+        style={{ backgroundImage: "url('/assets/img/bg-img/about-bg.png')" }}
+      ></div>
+      <div className="about-text">
+        <span>BHADOHI</span>
+      </div>
+      <div className="container">
+        <div className="row align-items-center">
+          <div className="col-lg-6">
+            <div
+              className="about-content white-content slide-anim"
+              data-delay="0.2"
+              data-offset="90"
+              data-direction="left"
+            >
+              <div className="section-heading white-content mb-30">
+                <h4 className="sub-heading">OUR HERITAGE &amp; LEGACY</h4>
+                <h2 className="section-title cursor-effect">
+                  Bhadohi Weaving Legacy, <br /> Now Serving{" "}
+                  <span>Thane &amp; Mumbai Homes</span>
+                </h2>
+              </div>
+              <ul className="about-list">
+                {HIGHLIGHTS.map((item) => (
+                  <li key={item}>
+                    <img src="/assets/img/icon/about-1.png" alt="about" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <p>
+                Since our grandfather&apos;s era (Dada ji ke zamane se), our
+                family has been crafting heirloom carpets on traditional Bhadohi
+                looms. Today, from our Thane showroom near White House Furniture
+                on NH-848 (Kalher&ndash;Kasheli), we deliver authentic silk,
+                wool, imported, and custom carpets across Thane West,
+                Hiranandani Estate, Ghodbunder Road, Mulund &amp; Mumbai at
+                direct factory rates.
+              </p>
+              <div className="about-btn">
+                <Link href="/about/" className="tl-primary-btn white-btn">
+                  Discover Our Legacy{" "}
+                  <span className="icon">
+                    <i className="fa-regular fa-arrow-right"></i>
+                  </span>
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-lg-6">
+            <div
+              className="about-img slide-anim"
+              data-delay="0.2"
+              data-offset="90"
+              data-direction="right"
+            >
+              <img
+                src="/assets/img/rooms/bhadohi-loom-workshop.jpg"
+                alt="Bhadohi Carpet Weaving Loom"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

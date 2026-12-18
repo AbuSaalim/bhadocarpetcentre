@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bccGold" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DF9F"/>
+      <stop offset="48%" stop-color="#CAA05C"/>
+      <stop offset="100%" stop-color="#946B2B"/>
+    </linearGradient>
+    <linearGradient id="bccGoldSoft" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DF9F" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#CAA05C" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Ornate Persian 8-Pointed Medallion -->
+  <rect x="13.5" y="13.5" width="37" height="37" rx="3" stroke="url(#bccGold)" stroke-width="2.1"/>
+  <rect x="13.5" y="13.5" width="37" height="37" rx="3" transform="rotate(45 32 32)" stroke="url(#bccGold)" stroke-width="2.1"/>
+  <!-- Fine Inner Woven Border -->
+  <polygon points="32,10.5 53.5,32 32,53.5 10.5,32" stroke="url(#bccGoldSoft)" stroke-width="1.2"/>
+  <rect x="17.5" y="17.5" width="29" height="29" rx="1.5" stroke="url(#bccGoldSoft)" stroke-width="0.9"/>
+  <!-- Medallion Finial Accents (N/S/E/W + Diagonals) -->
+  <polygon points="32,3.5 34,7.5 32,9.5 30,7.5" fill="#F6DF9F"/>
+  <polygon points="32,60.5 34,56.5 32,54.5 30,56.5" fill="#CAA05C"/>
+  <polygon points="3.5,32 7.5,30 9.5,32 7.5,34" fill="#F6DF9F"/>
+  <polygon points="60.5,32 56.5,30 54.5,32 56.5,34" fill="#CAA05C"/>
+  <!-- Inner Medallion Core -->
+  <circle cx="32" cy="32" r="13.8" fill="#18181A" fill-opacity="0.88" stroke="url(#bccGold)" stroke-width="1.4"/>
+  <!-- Heritage "B" Monogram -->
+  <path d="M26.4 23.4H33.5C36.4 23.4 38.2 24.9 38.2 27.3C38.2 29.1 37.1 30.4 35.3 31.0C37.6 31.5 39.0 33.1 39.0 35.4C39.0 38.1 36.9 40.0 33.7 40.0H26.4V23.4ZM29.3 25.9V30.0H33.0C34.4 30.0 35.2 29.2 35.2 27.9C35.2 26.7 34.4 25.9 33.0 25.9H29.3ZM29.3 32.3V37.5H33.4C35.0 37.5 36.0 36.6 36.0 34.9C36.0 33.2 35.0 32.3 33.4 32.3H29.3Z" fill="url(#bccGold)"/>
+</svg>
