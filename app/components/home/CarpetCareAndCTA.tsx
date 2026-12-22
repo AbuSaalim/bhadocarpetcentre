@@ -58,11 +58,16 @@ export default function CarpetCareAndCTA() {
         <div className="container container-2">
           <div className="row section-heading-wrap fade-top">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">CARPET KNOWLEDGE &amp; CARE</h4>
+                <span className="sub-heading">CARPET KNOWLEDGE &amp; CARE</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -92,7 +97,13 @@ export default function CarpetCareAndCTA() {
                 <SwiperSlide key={post.title}>
                   <div className="post-card">
                     <div className="post-thumb">
-                      <img src={post.img} alt={post.alt} loading="lazy" />
+                      <img
+                        src={post.img}
+                        alt={post.alt}
+                        width={420}
+                        height={300}
+                        loading="lazy"
+                      />
                       <span className="category">{post.category}</span>
                     </div>
                     <div className="post-content">
@@ -124,7 +135,13 @@ export default function CarpetCareAndCTA() {
             {[...ROOM_STRIP_ROW1, ...ROOM_STRIP_ROW1].map((img, i) => (
               <div key={`${img}-${i}`} className="gallary-scroll-item">
                 <Link href="/gallery/">
-                  <img src={img} alt="Bhadohi Carpet Showcase" loading="lazy" />
+                  <img
+                    src={img}
+                    alt="Bhadohi Carpet Showcase"
+                    width={420}
+                    height={320}
+                    loading="lazy"
+                  />
                 </Link>
               </div>
             ))}
@@ -135,7 +152,13 @@ export default function CarpetCareAndCTA() {
             {[...ROOM_STRIP_ROW2, ...ROOM_STRIP_ROW2].map((img, i) => (
               <div key={`${img}-${i}`} className="gallary-scroll-item">
                 <Link href="/gallery/">
-                  <img src={img} alt="Bhadohi Carpet Room" loading="lazy" />
+                  <img
+                    src={img}
+                    alt="Bhadohi Carpet Room"
+                    width={420}
+                    height={320}
+                    loading="lazy"
+                  />
                 </Link>
               </div>
             ))}
@@ -153,15 +176,14 @@ export default function CarpetCareAndCTA() {
         <div className="container">
           <div className="newsletter-wrap">
             <div className="section-heading text-center fade-top">
-              <h4 className="sub-heading">DIRECT FACTORY INQUIRIES</h4>
+              <span className="sub-heading">DIRECT FACTORY INQUIRIES</span>
               <h2 className="section-title cursor-effect">
                 Visit Our Thane Showroom or <span>Book a Home Visit</span>
               </h2>
               <p className="fade-top">
                 Visit us near White House Furniture, NH-848 (Kalher&ndash;Kasheli
-                Bridge, Thane) or chat on WhatsApp for sample books, custom room
-                measurements across Thane &amp; Mumbai, and direct factory
-                quotes.
+                Bridge, Thane). Or chat on WhatsApp for sample books, custom
+                room measurements, and direct factory quotes.
               </p>
             </div>
             <div className="text-center mt-4">

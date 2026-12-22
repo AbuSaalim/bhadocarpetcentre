@@ -9,10 +9,9 @@ import ArtisanSection from "./components/home/ArtisanSection";
 import CarpetCareAndCTA from "./components/home/CarpetCareAndCTA";
 
 export const metadata: Metadata = {
-  title:
-    "Bhadohi Carpet Centre Thane | Kashmiri Silk, Persian, Turkish & Custom Carpets",
+  title: "Bhadohi Carpet Centre | Luxury Carpets & Rugs in Thane",
   description:
-    "Visit Bhadohi Carpet Centre near White House Furniture, NH-848 Thane for authentic Kashmiri silk, Iranian & Turkish carpets, hand-tufted wool rugs, shaggy carpets & custom aada-teda rugs at direct factory prices.",
+    "Shop Kashmiri silk, Persian, Turkish, wool, shaggy & custom carpets in Thane (NH-848) at direct Bhadohi factory rates from Bhadohi Carpet Centre.",
   alternates: {
     canonical: "/",
   },

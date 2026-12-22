@@ -6,9 +6,9 @@ import CountUp from "../components/CountUp";
 import { getWhatsAppUrl } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: "About Bhadohi Carpet Centre Thane | Multi-Generational Carpet Heritage",
+  title: "Our Heritage & Legacy | Bhadohi Carpet Centre Thane",
   description:
-    "Rooted in our grandfather's era in Bhadohi, now serving Thane & Mumbai MMR from NH-848 (Near White House Furniture, Kalher–Kasheli). Direct manufacturer Kashmiri silk, wool, and custom carpets.",
+    "Multi-generational Bhadohi weavers serving Thane & Mumbai MMR from NH-848, Kalher–Kasheli with silk, wool & custom carpets at factory rates.",
   alternates: {
     canonical: "/about/",
   },
@@ -52,16 +52,21 @@ export default function AboutPage() {
 
       <section className="about-section-2 pt-130 pb-130">
         <div className="shape-1">
-          <img src="/assets/img/shapes/about-shape-1.png" alt="shape" />
+          <img
+            src="/assets/img/shapes/about-shape-1.png"
+            alt="shape"
+            width={220}
+            height={220}
+          />
         </div>
         <div className="container container-2">
           <div className="row about-wrap-2">
             <div className="col-lg-8">
               <div className="about-content-left">
                 <div className="section-heading">
-                  <h4 className="sub-heading">
+                  <span className="sub-heading">
                     FOUNDED IN OUR GRANDFATHER&apos;S ERA
-                  </h4>
+                  </span>
                   <h2 className="section-title title-2">
                     From Bhadohi Looms to{" "}
                     <span>Thane&apos;s Finest Carpet</span> Showroom
@@ -80,6 +85,8 @@ export default function AboutPage() {
                     <img
                       src="/assets/img/rooms/bhadohi-loom-workshop.jpg"
                       alt="Bhadohi Loom Workshop"
+                      width={340}
+                      height={260}
                       loading="lazy"
                     />
                   </div>
@@ -93,6 +100,8 @@ export default function AboutPage() {
                   <img
                     src="/assets/img/rooms/hall-living-silk.jpg"
                     alt="Kashmiri Silk Carpet"
+                    width={420}
+                    height={340}
                     loading="lazy"
                   />
                 </div>
@@ -136,11 +145,16 @@ export default function AboutPage() {
         <div className="container container-2">
           <div className="row section-heading-wrap ml-0 mw-100">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">OUR HERITAGE TIMELINE</h4>
+                <span className="sub-heading">OUR HERITAGE TIMELINE</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -169,7 +183,7 @@ export default function AboutPage() {
         <div className="container container-2">
           <div className="heading-space align-items-end">
             <div className="section-heading mb-0">
-              <h4 className="sub-heading">HOW WE WORK</h4>
+              <span className="sub-heading">HOW WE WORK</span>
               <h2 className="section-title title-2">
                 Our <span>Bespoke Carpet</span> <br /> Consultation &amp; Loom{" "}
                 <br /> Process
@@ -189,7 +203,13 @@ export default function AboutPage() {
               <div key={step.num} className="col-xl-3 col-lg-6 col-md-6">
                 <div className="process-item">
                   <div className="process-thumb">
-                    <img src={step.img} alt={step.title} loading="lazy" />
+                    <img
+                      src={step.img}
+                      alt={step.title}
+                      width={320}
+                      height={240}
+                      loading="lazy"
+                    />
                   </div>
                   <div className="process-content">
                     <h3 className="title">
@@ -204,22 +224,27 @@ export default function AboutPage() {
           </div>
 
           <div className="process-text">
-            <h5 className="bottom-text">
+            <p className="bottom-text">
               Ready to find the perfect carpet for your home?{" "}
               <Link href="/contact/">Book a Showroom Visit</Link>
-            </h5>
+            </p>
           </div>
         </div>
       </section>
 
       <section className="newsletter-section bg-white pb-130 overflow-hidden">
         <div className="bg-shape">
-          <img src="/assets/img/shapes/newsletter-shape.png" alt="shape" />
+          <img
+            src="/assets/img/shapes/newsletter-shape.png"
+            alt="shape"
+            width={600}
+            height={300}
+          />
         </div>
         <div className="container">
           <div className="newsletter-wrap">
             <div className="section-heading text-center">
-              <h4 className="sub-heading">DIRECT FACTORY INQUIRIES</h4>
+              <span className="sub-heading">DIRECT FACTORY INQUIRIES</span>
               <h2 className="section-title">
                 Experience Authentic <span>Bhadohi Craftsmanship</span>
               </h2>

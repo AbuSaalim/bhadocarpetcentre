@@ -1,28 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
   <defs>
-    <linearGradient id="bccGold" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F6DF9F"/>
+    <linearGradient id="goldGrad" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D79A"/>
       <stop offset="48%" stop-color="#CAA05C"/>
-      <stop offset="100%" stop-color="#946B2B"/>
+      <stop offset="100%" stop-color="#9A7234"/>
     </linearGradient>
-    <linearGradient id="bccGoldSoft" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F6DF9F" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#CAA05C" stop-opacity="0.45"/>
+    <linearGradient id="goldSoft" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E3B4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9A7234" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
-  <!-- Outer Ornate Persian 8-Pointed Medallion -->
-  <rect x="13.5" y="13.5" width="37" height="37" rx="3" stroke="url(#bccGold)" stroke-width="2.1"/>
-  <rect x="13.5" y="13.5" width="37" height="37" rx="3" transform="rotate(45 32 32)" stroke="url(#bccGold)" stroke-width="2.1"/>
-  <!-- Fine Inner Woven Border -->
-  <polygon points="32,10.5 53.5,32 32,53.5 10.5,32" stroke="url(#bccGoldSoft)" stroke-width="1.2"/>
-  <rect x="17.5" y="17.5" width="29" height="29" rx="1.5" stroke="url(#bccGoldSoft)" stroke-width="0.9"/>
-  <!-- Medallion Finial Accents (N/S/E/W + Diagonals) -->
-  <polygon points="32,3.5 34,7.5 32,9.5 30,7.5" fill="#F6DF9F"/>
-  <polygon points="32,60.5 34,56.5 32,54.5 30,56.5" fill="#CAA05C"/>
-  <polygon points="3.5,32 7.5,30 9.5,32 7.5,34" fill="#F6DF9F"/>
-  <polygon points="60.5,32 56.5,30 54.5,32 56.5,34" fill="#CAA05C"/>
-  <!-- Inner Medallion Core -->
-  <circle cx="32" cy="32" r="13.8" fill="#18181A" fill-opacity="0.88" stroke="url(#bccGold)" stroke-width="1.4"/>
-  <!-- Heritage "B" Monogram -->
-  <path d="M26.4 23.4H33.5C36.4 23.4 38.2 24.9 38.2 27.3C38.2 29.1 37.1 30.4 35.3 31.0C37.6 31.5 39.0 33.1 39.0 35.4C39.0 38.1 36.9 40.0 33.7 40.0H26.4V23.4ZM29.3 25.9V30.0H33.0C34.4 30.0 35.2 29.2 35.2 27.9C35.2 26.7 34.4 25.9 33.0 25.9H29.3ZM29.3 32.3V37.5H33.4C35.0 37.5 36.0 36.6 36.0 34.9C36.0 33.2 35.0 32.3 33.4 32.3H29.3Z" fill="url(#bccGold)"/>
+
+  <!-- Subtle Medallion Glow Backing -->
+  <circle cx="60" cy="60" r="52" fill="url(#goldSoft)"/>
+
+  <!-- Outer 8-Point Royal Persian Star (Rub el Hizb) -->
+  <rect x="23" y="23" width="74" height="74" rx="5" stroke="url(#goldGrad)" stroke-width="3.2"/>
+  <rect x="23" y="23" width="74" height="74" rx="5" transform="rotate(45 60 60)" stroke="url(#goldGrad)" stroke-width="3.2"/>
+
+  <!-- Inner Octagonal Loom Frame -->
+  <circle cx="60" cy="60" r="30" fill="#141416" stroke="url(#goldGrad)" stroke-width="2.2"/>
+  <circle cx="60" cy="60" r="24" stroke="url(#goldGrad)" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Corner Medallion Flourish Dots (Carpet Knot Accents) -->
+  <circle cx="60" cy="8.5" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="60" cy="111.5" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="8.5" cy="60" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="111.5" cy="60" r="2.6" fill="url(#goldGrad)"/>
+
+  <!-- Royal Serif "B" Monogram -->
+  <text
+    x="60"
+    y="69"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="34"
+    font-weight="700"
+    fill="url(#goldGrad)"
+    letter-spacing="1"
+  >B</text>
 </svg>

@@ -20,11 +20,16 @@ export default function TestimonialsAndSponsors() {
         <div className="container container-2">
           <div className="row section-heading-wrap fade-top">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">CLIENT REVIEWS</h4>
+                <span className="sub-heading">CLIENT REVIEWS</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -47,6 +52,8 @@ export default function TestimonialsAndSponsors() {
                 <img
                   src="/assets/img/rooms/hall-persian-royal.jpg"
                   alt="Client Living Hall Showcase"
+                  width={600}
+                  height={480}
                   loading="lazy"
                 />
               </div>
@@ -105,6 +112,8 @@ export default function TestimonialsAndSponsors() {
                       <img
                         src="/assets/img/testi/testi-author-1.png"
                         alt="Rajesh & Meera Kulkarni"
+                        width={60}
+                        height={60}
                         loading="lazy"
                       />
                     </div>
@@ -123,10 +132,10 @@ export default function TestimonialsAndSponsors() {
       <section className="sponsor-section sponsor-1 bg-grey pt-120 pb-130 overflow-hidden">
         <div className="container">
           <div className="sponsor-text-wrap">
-            <h5 className="sponsor-text">
+            <p className="sponsor-text">
               Trusted by <span>15,000+</span> Homes &amp; Designers Across
               Thane, Mumbai &amp; India
-            </h5>
+            </p>
           </div>
           <div className="sponsor-carousel swiper">
             <Swiper
@@ -145,7 +154,13 @@ export default function TestimonialsAndSponsors() {
               {SPONSORS.map((src, i) => (
                 <SwiperSlide key={src}>
                   <div className="sponsor-item">
-                    <img src={src} alt={`Partner ${i + 1}`} loading="lazy" />
+                    <img
+                      src={src}
+                      alt={`Partner ${i + 1}`}
+                      width={160}
+                      height={60}
+                      loading="lazy"
+                    />
                   </div>
                 </SwiperSlide>
               ))}

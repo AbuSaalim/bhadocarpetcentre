@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { NAV_ITEMS } from "@/data/siteConfig";
+import BrandCrest from "./BrandCrest";
 
 interface HeaderProps {
   onOpenMobileMenu: () => void;
@@ -53,10 +54,7 @@ export default function Header({ onOpenMobileMenu }: HeaderProps) {
               <div className="header-logo d-lg-block">
                 <Link href="/" className="custom-brand-logo">
                   <span className="brand-crest">
-                    <img
-                      src="/assets/img/logo/bhadohi-emblem.svg"
-                      alt="Bhadohi Carpet Centre Crest"
-                    />
+                    <BrandCrest size={46} />
                   </span>
                   <span className="brand-wordmark">
                     <span className="brand-main">Bhadohi</span>
@@ -67,7 +65,7 @@ export default function Header({ onOpenMobileMenu }: HeaderProps) {
               </div>
             </div>
 
-            <div className="header-menu-wrap">
+            <div className="header-menu-wrap d-none d-lg-flex">
               <div className="mobile-menu-items">
                 <ul>
                   {NAV_ITEMS.map((item) => (
@@ -112,7 +110,14 @@ export default function Header({ onOpenMobileMenu }: HeaderProps) {
                 type="button"
                 aria-label="Open mobile menu"
                 onClick={onOpenMobileMenu}
-                style={{ color: "inherit", fontSize: "22px" }}
+                style={{
+                  color: "#ffffff",
+                  fontSize: "22px",
+                  padding: "6px 8px",
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
               >
                 <i className="fa-sharp fa-solid fa-bars"></i>
               </button>

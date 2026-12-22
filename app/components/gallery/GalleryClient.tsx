@@ -70,11 +70,16 @@ export default function GalleryClient() {
         <div className="container container-2">
           <div className="row section-heading-wrap ml-0 mw-100 mb-4">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">COMPLETE CARPET LOOKBOOK</h4>
+                <span className="sub-heading">COMPLETE CARPET LOOKBOOK</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -184,6 +189,8 @@ export default function GalleryClient() {
                         <img
                           src={item.img}
                           alt={`${item.catalogueName} - ${item.code}`}
+                          width={420}
+                          height={280}
                           loading="lazy"
                           style={{
                             width: "100%",
@@ -271,12 +278,17 @@ export default function GalleryClient() {
         style={{ borderTop: "1px solid #eaeaea" }}
       >
         <div className="bg-shape">
-          <img src="/assets/img/shapes/newsletter-shape.png" alt="shape" />
+          <img
+            src="/assets/img/shapes/newsletter-shape.png"
+            alt="shape"
+            width={600}
+            height={300}
+          />
         </div>
         <div className="container">
           <div className="newsletter-wrap text-center">
             <div className="section-heading text-center align-items-center mb-4">
-              <h4 className="sub-heading">DIRECT SHOWROOM INQUIRIES</h4>
+              <span className="sub-heading">DIRECT SHOWROOM INQUIRIES</span>
               <h2 className="section-title">
                 Need Custom Sizes or <span>Wholesale Pricing?</span>
               </h2>

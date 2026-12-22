@@ -4,10 +4,9 @@ import CustomFaqAccordion from "../components/custom-carpets/CustomFaqAccordion"
 import { getWhatsAppUrl } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title:
-    "Custom Shaped & Wall-to-Wall Carpets in Thane | Aada-Teda Bespoke Rugs",
+  title: "Custom & Wall-to-Wall Carpets Thane | Bhadohi Carpet",
   description:
-    "Get custom-shaped (aada-teda) carpets for irregular rooms, L-shaped sofas, bay windows, staircases & wall-to-wall fitted flooring in Thane & Mumbai MMR from Bhadohi Carpet Centre.",
+    "Bespoke aada-teda custom-shaped rugs, staircase runners & wall-to-wall fitted carpeting in Thane & Mumbai MMR at direct Bhadohi loom prices.",
   alternates: {
     canonical: "/custom-carpets/",
   },
@@ -176,6 +175,8 @@ export default function CustomCarpetsPage() {
                   <img
                     src="/assets/img/rooms/custom-curved-lounge.jpg"
                     alt="Custom Handcrafted Carpet Workshop"
+                    width={860}
+                    height={520}
                     style={{ width: "100%", borderRadius: "6px" }}
                   />
                 </div>
@@ -287,6 +288,8 @@ export default function CustomCarpetsPage() {
                     <img
                       src="/assets/img/rooms/wall-to-wall-suite.jpg"
                       alt="Handcrafted Custom Carpet Details"
+                      width={420}
+                      height={300}
                       style={{ borderRadius: "4px" }}
                       loading="lazy"
                     />
@@ -295,6 +298,8 @@ export default function CustomCarpetsPage() {
                     <img
                       src="/assets/img/rooms/staircase-runner-foyer.jpg"
                       alt="Wall to Wall Fitted Luxury Carpet"
+                      width={420}
+                      height={300}
                       style={{ borderRadius: "4px" }}
                       loading="lazy"
                     />

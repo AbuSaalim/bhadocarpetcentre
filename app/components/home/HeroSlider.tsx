@@ -131,10 +131,7 @@ export default function HeroSlider() {
             delay: 7000,
             disableOnInteraction: false,
           }}
-          pagination={{
-            el: ".antra-swiper-pagination",
-            clickable: true,
-          }}
+          pagination={false}
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
           }}
@@ -153,14 +150,14 @@ export default function HeroSlider() {
                   <div className="slider-content-wrap">
                     <div className="slider-content">
                       <div className="section-heading white-content">
-                        <h4
+                        <span
                           className="sub-heading"
                           data-animation="antra-fadeInDown"
                           data-delay="400ms"
                           data-duration="1200ms"
                         >
                           {slide.subHeading}
-                        </h4>
+                        </span>
                         {idx === 0 ? (
                           <h1
                             className="section-title cursor-effect"
@@ -218,7 +215,7 @@ export default function HeroSlider() {
                   data-duration="1200ms"
                 >
                   <div className="slider-element">
-                    <h3 className="element-title">{slide.statNumber}</h3>
+                    <p className="element-title">{slide.statNumber}</p>
                     <span>
                       {slide.statTitleLine1} <br /> {slide.statTitleLine2}
                     </span>
@@ -237,14 +234,18 @@ export default function HeroSlider() {
                     </p>
                   </div>
                   <div className="slider-thumb">
-                    <img src={slide.thumb} alt={slide.thumbAlt} />
+                    <img
+                      src={slide.thumb}
+                      alt={slide.thumbAlt}
+                      width={280}
+                      height={320}
+                    />
                   </div>
                 </div>
               </div>
             </SwiperSlide>
           ))}
         </Swiper>
-        <div className="antra-swiper-pagination"></div>
       </div>
     </section>
   );

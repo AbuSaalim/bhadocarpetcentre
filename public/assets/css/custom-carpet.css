@@ -11,8 +11,8 @@
 }
 
 .custom-brand-logo .brand-crest {
-    width: 42px;
-    height: 42px;
+    width: 46px;
+    height: 46px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
@@ -29,7 +29,7 @@
 
 .custom-brand-logo:hover .brand-crest {
     transform: scale(1.06);
-    filter: drop-shadow(0 0 8px rgba(202, 160, 92, 0.45));
+    filter: drop-shadow(0 0 10px rgba(202, 160, 92, 0.5));
 }
 
 .custom-brand-logo .brand-wordmark {
@@ -39,10 +39,10 @@
 }
 
 .custom-brand-logo .brand-main {
-    font-family: var(--tl-ff-heading, 'Cal Sans', serif);
+    font-family: 'Cinzel', Georgia, serif;
     font-size: 22px;
     font-weight: 700;
-    letter-spacing: 2.5px;
+    letter-spacing: 3px;
     color: #191919;
     transition: color 0.3s ease;
     text-transform: uppercase;
@@ -52,14 +52,14 @@
 .custom-brand-logo .brand-divider {
     width: 100%;
     height: 1px;
-    background: linear-gradient(90deg, rgba(202, 160, 92, 0.85) 0%, rgba(202, 160, 92, 0.15) 100%);
-    margin: 3px 0;
+    background: linear-gradient(90deg, rgba(202, 160, 92, 0.95) 0%, rgba(202, 160, 92, 0.2) 100%);
+    margin: 4px 0 3px;
 }
 
 .custom-brand-logo .brand-sub {
-    font-size: 10px;
+    font-size: 9.5px;
     font-weight: 700;
-    letter-spacing: 3.4px;
+    letter-spacing: 3.6px;
     color: var(--tl-color-theme-primary, #CAA05C);
     text-transform: uppercase;
     line-height: 1.1;
@@ -82,97 +82,206 @@
     color: #ffffff !important;
 }
 
-/* Centered Header Navigation */
+/* Mobile-first Header Navigation */
 .header-nav-centered {
     display: flex !important;
     align-items: center !important;
     justify-content: space-between !important;
+    flex-wrap: nowrap !important;
     width: 100% !important;
+    gap: 12px;
 }
 
 .header-nav-centered .header-logo-wrap {
-    min-width: 245px;
+    min-width: 0;
     flex-shrink: 0;
 }
 
 .header-nav-centered .header-menu-wrap {
-    flex: 1 !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-}
-
-.header-nav-centered .header-menu-wrap .mobile-menu-items {
-    display: flex !important;
-    justify-content: center !important;
-    width: 100% !important;
-}
-
-.header-nav-centered .header-menu-wrap .mobile-menu-items ul {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.header-nav-centered .header-menu-wrap .mobile-menu-items ul li {
-    display: inline-block !important;
-    margin: 0 16px !important;
-}
-
-.header-nav-centered .header-menu-wrap .mobile-menu-items ul li a {
-    display: block !important;
-    padding: 24px 0 !important;
-    font-size: 16px !important;
-    font-weight: 500 !important;
-    white-space: nowrap !important;
-    color: #ffffff !important;
-    transition: color 0.3s ease !important;
-}
-
-.header-nav-centered .header-menu-wrap .mobile-menu-items ul li.active a,
-.header-nav-centered .header-menu-wrap .mobile-menu-items ul li a:hover {
-    color: var(--tl-color-theme-primary, #CAA05C) !important;
+    display: none !important;
 }
 
 .header-nav-centered .header-spacer-wrap {
-    min-width: 245px;
+    display: none !important;
+}
+
+.header-nav-centered .mobile-side-menu-toggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
     flex-shrink: 0;
 }
 
+.header-nav-centered .mobile-side-menu-toggle button,
+.header-nav-centered .mobile-side-menu-toggle a {
+    font-size: 22px;
+    color: #ffffff !important;
+}
+
+/* Global Mobile & Tablet Responsive Typography */
 @media (max-width: 991px) {
-    .header-nav-centered .header-menu-wrap {
-        display: none !important;
+    .page-header {
+        padding: 130px 0 60px !important;
     }
-    .header-nav-centered .header-spacer-wrap {
-        display: none !important;
+    .page-header .page-header-content .title {
+        font-size: clamp(28px, 6.2vw, 44px) !important;
+        line-height: 1.18 !important;
+        margin-bottom: 10px !important;
     }
-    .header-nav-centered .mobile-side-menu-toggle a {
-        font-size: 24px;
-        color: #ffffff !important;
+    .page-header .page-header-content .sub-title {
+        font-size: 13px !important;
+        letter-spacing: 1px;
+    }
+    .section-heading .section-title,
+    .section-heading .section-title.title-2 {
+        font-size: clamp(24px, 5.4vw, 38px) !important;
+        line-height: 1.22 !important;
+    }
+    .slider-item .slider-content .section-heading .section-title {
+        font-size: clamp(30px, 7.2vw, 46px) !important;
+        line-height: 1.14 !important;
+    }
+    .video-section .video-content .video-title {
+        font-size: clamp(26px, 5.8vw, 40px) !important;
+        line-height: 1.2 !important;
+    }
+    .service-details-content .details-title {
+        font-size: clamp(22px, 5vw, 32px) !important;
+        line-height: 1.25 !important;
+    }
+    .about-counter-wrap .counter-content .title {
+        font-size: clamp(38px, 9vw, 56px) !important;
+        line-height: 1.1 !important;
+        margin-bottom: 8px !important;
+        display: block !important;
+    }
+    .about-counter-wrap .counter-content p {
+        line-height: 1.45 !important;
+        margin-bottom: 18px !important;
+    }
+    .about-section .about-text span,
+    .history-section .history-text span,
+    .skill-section .skill-text,
+    .gallary-section .gallary-text span {
+        font-size: clamp(56px, 18vw, 130px) !important;
     }
 }
 
-/* Floating WhatsApp Button */
+@media (max-width: 575px) {
+    .page-header {
+        padding: 115px 0 48px !important;
+    }
+    .page-header .page-header-content .title {
+        font-size: clamp(24px, 6.5vw, 32px) !important;
+    }
+    .section-heading .section-title,
+    .section-heading .section-title.title-2 {
+        font-size: clamp(22px, 6vw, 28px) !important;
+    }
+    .slider-item .slider-content .section-heading .section-title {
+        font-size: clamp(28px, 7.5vw, 36px) !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .header .primary-header {
+        padding: 12px 0 !important;
+        background: rgba(16, 16, 18, 0.88);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+    .slider-section .slider-item {
+        padding-top: 135px !important;
+        padding-bottom: 65px !important;
+    }
+    .slider-section .slider-item .slider-content {
+        text-align: left !important;
+    }
+    .slider-section .slider-item .section-heading {
+        align-items: flex-start !important;
+    }
+    .slider-section .slider-item .bottom-content {
+        align-items: flex-start !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .header-nav-centered .header-logo-wrap {
+        min-width: 245px;
+    }
+
+    .header-nav-centered .header-menu-wrap {
+        flex: 1 !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .header-nav-centered .header-menu-wrap .mobile-menu-items {
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .header-nav-centered .header-menu-wrap .mobile-menu-items ul {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        list-style: none !important;
+    }
+
+    .header-nav-centered .header-menu-wrap .mobile-menu-items ul li {
+        display: inline-block !important;
+        margin: 0 16px !important;
+    }
+
+    .header-nav-centered .header-menu-wrap .mobile-menu-items ul li a {
+        display: block !important;
+        padding: 24px 0 !important;
+        font-size: 16px !important;
+        font-weight: 500 !important;
+        white-space: nowrap !important;
+        color: #ffffff !important;
+        transition: color 0.3s ease !important;
+    }
+
+    .header-nav-centered .header-menu-wrap .mobile-menu-items ul li.active a,
+    .header-nav-centered .header-menu-wrap .mobile-menu-items ul li a:hover {
+        color: var(--tl-color-theme-primary, #CAA05C) !important;
+    }
+
+    .header-nav-centered .header-spacer-wrap {
+        display: block !important;
+        min-width: 245px;
+        flex-shrink: 0;
+    }
+
+    .header-nav-centered .mobile-side-menu-toggle {
+        display: none !important;
+    }
+}
+
+/* Floating WhatsApp Button (Square UI) */
 .whatsapp-floating-btn {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 58px;
-    height: 58px;
+    position: fixed !important;
+    bottom: 28px !important;
+    right: 24px !important;
+    width: 52px !important;
+    height: 52px !important;
     background: #25D366;
     color: #ffffff !important;
-    border-radius: 50%;
+    border-radius: 10px !important;
     text-align: center;
-    font-size: 30px;
+    font-size: 28px;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
-    z-index: 99999;
-    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+    z-index: 99999 !important;
+    transition: all 0.25s ease;
 }
 
 .whatsapp-floating-btn:hover {
@@ -183,6 +292,10 @@
 
 .whatsapp-floating-btn i {
     line-height: 1;
+}
+
+.side-menu-list li i {
+    flex-shrink: 0;
 }
 
 /* Mobile Adjustments */
@@ -203,11 +316,12 @@
         letter-spacing: 2px;
     }
     .whatsapp-floating-btn {
-        bottom: 20px;
-        right: 20px;
-        width: 50px;
-        height: 50px;
-        font-size: 26px;
+        bottom: 18px !important;
+        right: 16px !important;
+        width: 46px !important;
+        height: 46px !important;
+        font-size: 24px !important;
+        border-radius: 10px !important;
     }
 }
 
@@ -525,5 +639,57 @@
 .header-menu-wrap .mobile-menu-items > ul > li > ul.sub-menu li.active a {
     color: #CAA05C !important;
     background: rgba(202, 160, 92, 0.08);
+}
+
+/* Mobile-First Polish: Floating buttons, Footer Email, Map & Section Spacing */
+#scroll-percentage,
+#scroll-percentage.active {
+    bottom: 92px !important;
+    right: 24px !important;
+    border-radius: 10px !important;
+    z-index: 99998 !important;
+}
+
+#scroll-percentage-value {
+    border-radius: 8px !important;
+}
+
+@media (max-width: 767px) {
+    #scroll-percentage,
+    #scroll-percentage.active {
+        bottom: 76px !important;
+        right: 16px !important;
+        width: 46px !important;
+        height: 46px !important;
+        border-radius: 10px !important;
+    }
+
+    .footer-widget .footer-address .number,
+    .footer-widget .footer-address .mail {
+        font-size: clamp(16px, 4.3vw, 20px) !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    .pt-150, .pt-140, .pt-130, .pt-120, .pt-100 {
+        padding-top: 68px !important;
+    }
+    .pb-150, .pb-140, .pb-130, .pb-120, .pb-110, .pb-100 {
+        padding-bottom: 68px !important;
+    }
+
+    .map-wrapper iframe {
+        height: 300px !important;
+    }
+
+    .service-details-items,
+    .service-details-img-wrap,
+    .service-details-list-wrap {
+        grid-template-columns: 1fr !important;
+    }
+
+    .team-item {
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
 }
 

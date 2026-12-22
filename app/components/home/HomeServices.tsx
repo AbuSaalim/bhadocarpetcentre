@@ -43,11 +43,16 @@ export default function HomeServices() {
       <div className="container">
         <div className="row section-heading-wrap fade-top">
           <div className="shape">
-            <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+            <img
+              src="/assets/img/shapes/section-heading.png"
+              alt="shape"
+              width={480}
+              height={120}
+            />
           </div>
           <div className="col-lg-4 col-md-12">
             <div className="section-heading mb-0">
-              <h4 className="sub-heading">COMPLETE CARPET RANGE IN THANE</h4>
+              <span className="sub-heading">COMPLETE CARPET RANGE IN THANE</span>
             </div>
           </div>
           <div className="col-lg-8 col-md-12">

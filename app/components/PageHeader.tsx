@@ -18,13 +18,13 @@ export default function PageHeader({ title, breadcrumb }: PageHeaderProps) {
       <div className="container">
         <div className="page-header-content">
           <h1 className="title">{title}</h1>
-          <h4 className="sub-title">
+          <p className="sub-title">
             <Link className="home" href="/">
               Home{" "}
             </Link>
             <span className="icon">-</span>
             <span className="inner-page"> {breadcrumb}</span>
-          </h4>
+          </p>
         </div>
       </div>
     </section>

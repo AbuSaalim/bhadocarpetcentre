@@ -4,10 +4,9 @@ import PageHeader from "../components/PageHeader";
 import { CATALOGUES } from "@/data/catalogues";
 
 export const metadata: Metadata = {
-  title:
-    "Carpet Catalogues in Thane | Elara, Mogul, Royal, Vintage & Modern Rugs",
+  title: "Carpet Catalogues in Thane | Bhadohi Carpet Centre",
   description:
-    "Explore our complete carpet catalogues in Thane: Elara, Mogul, Royal, Vintage, Sparkle Modern & Fade Modern collections with design codes and direct factory rates.",
+    "Explore Elara, Mogul, Royal, Vintage, Sparkle Modern & Fade Modern carpet catalogues with design codes and direct factory rates in Thane.",
   alternates: {
     canonical: "/catalogues/",
   },
@@ -22,11 +21,16 @@ export default function CataloguesPage() {
         <div className="container container-2">
           <div className="row section-heading-wrap mb-5">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">DIGITAL CATALOGUES</h4>
+                <span className="sub-heading">DIGITAL CATALOGUES</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -70,6 +74,8 @@ export default function CataloguesPage() {
                       <img
                         src={cat.coverImg}
                         alt={cat.name}
+                        width={420}
+                        height={290}
                         loading="lazy"
                         style={{
                           width: "100%",

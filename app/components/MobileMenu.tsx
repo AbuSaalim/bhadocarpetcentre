@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { NAV_ITEMS, SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
+import BrandCrest from "./BrandCrest";
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -27,10 +28,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           <div className="side-menu-head">
             <Link href="/" className="custom-brand-logo" onClick={onClose}>
               <span className="brand-crest">
-                <img
-                  src="/assets/img/logo/bhadohi-emblem.svg"
-                  alt="Bhadohi Carpet Centre Crest"
-                />
+                <BrandCrest size={34} />
               </span>
               <span className="brand-wordmark">
                 <span className="brand-main">Bhadohi</span>
@@ -50,16 +48,17 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
           <div className="side-menu-wrap">
             <nav className="mean-nav" aria-label="Mobile Navigation">
-              <ul style={{ listStyle: "none", padding: 0, margin: "16px 0" }}>
+              <ul style={{ listStyle: "none", padding: 0, margin: "12px 0 20px" }}>
                 {NAV_ITEMS.map((item) => {
                   const hasChildren = Boolean(item.children?.length);
                   const isExpanded = openDropdown === item.label;
+                  const active = isActive(item.href);
                   return (
                     <li
                       key={item.href}
                       style={{
-                        borderBottom: "1px solid rgba(255,255,255,0.08)",
-                        padding: "10px 0",
+                        borderBottom: "1px solid #ece8df",
+                        padding: "11px 0",
                       }}
                     >
                       <div
@@ -73,8 +72,8 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                           href={item.href}
                           onClick={onClose}
                           style={{
-                            color: isActive(item.href) ? "#CAA05C" : "#ffffff",
-                            fontWeight: isActive(item.href) ? 600 : 400,
+                            color: active ? "#CAA05C" : "#191919",
+                            fontWeight: active ? 700 : 500,
                             fontSize: "16px",
                             display: "block",
                           }}
@@ -90,8 +89,10 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                             }
                             style={{
                               color: "#CAA05C",
-                              fontSize: "16px",
-                              padding: "4px 8px",
+                              fontSize: "15px",
+                              padding: "4px 10px",
+                              border: "1px solid #e6e1d6",
+                              borderRadius: "4px",
                             }}
                           >
                             <i
@@ -107,7 +108,8 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                           style={{
                             listStyle: "none",
                             padding: "8px 0 4px 14px",
-                            margin: 0,
+                            margin: "6px 0 0",
+                            borderLeft: "2px solid #CAA05C",
                           }}
                         >
                           {item.children!.map((sub) => (
@@ -119,7 +121,8 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                                   color:
                                     pathname === sub.href
                                       ? "#CAA05C"
-                                      : "#d4d4d8",
+                                      : "#4d4d52",
+                                  fontWeight: pathname === sub.href ? 600 : 400,
                                   fontSize: "14px",
                                   display: "block",
                                 }}

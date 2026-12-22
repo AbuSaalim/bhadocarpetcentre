@@ -5,12 +5,11 @@ import { SITE_CONFIG } from "@/data/siteConfig";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default:
-      "Bhadohi Carpet Centre Thane | Kashmiri Silk, Persian, Turkish & Custom Carpets",
-    template: "%s | Bhadohi Carpet Centre Thane",
+    default: "Bhadohi Carpet Centre | Luxury Carpets & Rugs in Thane",
+    template: "%s",
   },
   description:
-    "Shop authentic handmade Kashmiri silk, Iranian, Turkish, hand-tufted wool, shaggy, powerloom & custom aada-teda carpets in Thane (NH-848, Near White House Furniture). Multi-generational Bhadohi weavers at direct factory prices.",
+    "Shop Kashmiri silk, Persian, Turkish, wool, shaggy & custom carpets in Thane (NH-848) at direct Bhadohi factory rates from Bhadohi Carpet Centre.",
   keywords: [
     "carpet shop in Thane",
     "Bhadohi Carpet Centre Thane",
@@ -26,12 +25,6 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
   },
   icons: {
     icon: "/assets/img/favicon.png",
@@ -59,45 +52,68 @@ export const metadata: Metadata = {
   },
 };
 
-const LOCAL_BUSINESS_SCHEMA = {
+const STRUCTURED_DATA_GRAPH = {
   "@context": "https://schema.org",
-  "@type": "HomeGoodsStore",
-  name: "Bhadohi Carpet Centre",
-  url: SITE_CONFIG.domain,
-  email: SITE_CONFIG.email,
-  image: `${SITE_CONFIG.domain}/assets/img/rooms/hall-living-silk.jpg`,
-  priceRange: "₹₹ - ₹₹₹₹",
-  description:
-    "Multi-generational carpet manufacturers from Bhadohi offering Kashmiri silk, Iranian & Turkish carpets, hand-tufted wool rugs, shaggy carpets, powerloom catalogues, wall-to-wall carpeting, and custom aada-teda rugs in Thane & Mumbai MMR.",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress:
-      "Near White House Furniture, NH-848 (Thane–Bhiwandi Road), Kalher–Kasheli Bridge, Pimplas",
-    addressLocality: "Thane",
-    addressRegion: "MH",
-    postalCode: "421302",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 19.26848,
-    longitude: 73.03682,
-  },
-  areaServed: ["Thane", "Mumbai", "Navi Mumbai", "Bhiwandi", "Bhadohi", "India"],
-  openingHoursSpecification: [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday",
+      "@type": "Organization",
+      "@id": `${SITE_CONFIG.domain}/#organization`,
+      name: "Bhadohi Carpet Centre",
+      url: SITE_CONFIG.domain,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}/assets/img/logo/bhadohi-emblem.png`,
+      },
+      sameAs: [SITE_CONFIG.thaneShowroom.mapUrl, SITE_CONFIG.domain],
+    },
+    {
+      "@type": "HomeGoodsStore",
+      "@id": `${SITE_CONFIG.domain}/#localbusiness`,
+      name: "Bhadohi Carpet Centre",
+      url: SITE_CONFIG.domain,
+      logo: `${SITE_CONFIG.domain}/assets/img/logo/bhadohi-emblem.png`,
+      image: `${SITE_CONFIG.domain}/assets/img/rooms/hall-living-silk.jpg`,
+      telephone: SITE_CONFIG.phoneDisplay || "+91-98200-00000",
+      email: SITE_CONFIG.email,
+      hasMap: SITE_CONFIG.thaneShowroom.mapUrl,
+      priceRange: "₹₹ - ₹₹₹₹",
+      parentOrganization: {
+        "@id": `${SITE_CONFIG.domain}/#organization`,
+      },
+      description:
+        "Multi-generational carpet manufacturers from Bhadohi offering Kashmiri silk, Iranian & Turkish carpets, hand-tufted wool rugs, shaggy carpets, powerloom catalogues, wall-to-wall carpeting, and custom aada-teda rugs in Thane & Mumbai MMR.",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress:
+          "Near White House Furniture, NH-848 (Thane–Bhiwandi Road), Kalher–Kasheli Bridge, Pimplas",
+        addressLocality: "Thane",
+        addressRegion: "MH",
+        postalCode: "421302",
+        addressCountry: "IN",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 19.26848,
+        longitude: 73.03682,
+      },
+      areaServed: ["Thane", "Mumbai", "Navi Mumbai", "Bhiwandi", "Bhadohi", "India"],
+      sameAs: [SITE_CONFIG.thaneShowroom.mapUrl, SITE_CONFIG.domain],
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday",
+          ],
+          opens: "10:00",
+          closes: "21:00",
+        },
       ],
-      opens: "10:00",
-      closes: "21:00",
     },
   ],
 };
@@ -134,7 +150,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(LOCAL_BUSINESS_SCHEMA),
+            __html: JSON.stringify(STRUCTURED_DATA_GRAPH),
           }}
         />
       </head>

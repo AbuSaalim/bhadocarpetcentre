@@ -62,11 +62,16 @@ export default function CraftsmanshipInteractive() {
       <div className="container container-2">
         <div className="row section-heading-wrap feature-top">
           <div className="shape">
-            <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+            <img
+              src="/assets/img/shapes/section-heading.png"
+              alt="shape"
+              width={480}
+              height={120}
+            />
           </div>
           <div className="col-lg-4 col-md-12">
             <div className="section-heading mb-0">
-              <h4 className="sub-heading">ANCIENT BHADOHI TRADITION</h4>
+              <span className="sub-heading">ANCIENT BHADOHI TRADITION</span>
             </div>
           </div>
           <div className="col-lg-8 col-md-12">
@@ -95,6 +100,8 @@ export default function CraftsmanshipInteractive() {
                   ref={disciplineImgRef}
                   src={activeDiscipline.img}
                   alt={activeDiscipline.title}
+                  width={600}
+                  height={480}
                 />
                 <div className="img-content">
                   <p>{activeDiscipline.desc}</p>

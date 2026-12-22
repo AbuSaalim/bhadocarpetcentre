@@ -43,7 +43,7 @@ export default function WeavingProcess() {
       <div className="container container-2">
         <div className="heading-space align-items-end">
           <div className="section-heading mb-0">
-            <h4 className="sub-heading">OUR WEAVING HERITAGE</h4>
+            <span className="sub-heading">OUR WEAVING HERITAGE</span>
             <h2 className="section-title cursor-effect title-2">
               The Traditional <span>Art of Weaving</span> From Loom to Luxury
             </h2>
@@ -62,7 +62,13 @@ export default function WeavingProcess() {
             <div key={step.num} className="col-xl-3 col-lg-6 col-md-6">
               <div className="process-item fade-top">
                 <div className="process-thumb">
-                  <img src={step.img} alt={step.alt} loading="lazy" />
+                  <img
+                    src={step.img}
+                    alt={step.alt}
+                    width={320}
+                    height={240}
+                    loading="lazy"
+                  />
                 </div>
                 <div className="process-content">
                   <h3 className="title">

@@ -8,11 +8,11 @@ export const SITE_CONFIG = {
   name: "Bhadohi Carpet Centre",
   shortName: "Bhadohi",
   tagline: "Carpet Centre",
-  domain: "https://bhadohicarpetcentre.in",
+  domain: "https://www.bhadohicarpetcentre.in",
   email: "info@bhadohicarpetcentre.in",
   // Update whatsappNumber with country code (e.g., "9198XXXXXXXX") when ready
-  whatsappNumber: "",
-  phoneDisplay: "",
+  whatsappNumber: "919702031429",
+  phoneDisplay: "+91 97020 31429",
   thaneShowroom: {
     short: "Near White House Furniture, NH-848, Kalher–Kasheli, Thane 421302",
     full: "Near White House Furniture, NH-848 (Thane–Bhiwandi Road), Kalher–Kasheli Bridge, Thane - 421302",

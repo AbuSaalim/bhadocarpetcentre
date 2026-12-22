@@ -27,7 +27,7 @@ export default function HomeAbout() {
               data-direction="left"
             >
               <div className="section-heading white-content mb-30">
-                <h4 className="sub-heading">OUR HERITAGE &amp; LEGACY</h4>
+                <span className="sub-heading">OUR HERITAGE &amp; LEGACY</span>
                 <h2 className="section-title cursor-effect">
                   Bhadohi Weaving Legacy, <br /> Now Serving{" "}
                   <span>Thane &amp; Mumbai Homes</span>
@@ -36,19 +36,23 @@ export default function HomeAbout() {
               <ul className="about-list">
                 {HIGHLIGHTS.map((item) => (
                   <li key={item}>
-                    <img src="/assets/img/icon/about-1.png" alt="about" />
+                    <img
+                      src="/assets/img/icon/about-1.png"
+                      alt="about"
+                      width={20}
+                      height={20}
+                    />
                     {item}
                   </li>
                 ))}
               </ul>
               <p>
-                Since our grandfather&apos;s era (Dada ji ke zamane se), our
-                family has been crafting heirloom carpets on traditional Bhadohi
-                looms. Today, from our Thane showroom near White House Furniture
-                on NH-848 (Kalher&ndash;Kasheli), we deliver authentic silk,
-                wool, imported, and custom carpets across Thane West,
-                Hiranandani Estate, Ghodbunder Road, Mulund &amp; Mumbai at
-                direct factory rates.
+                Since our grandfather&apos;s era, our family has crafted
+                heirloom carpets on traditional Bhadohi looms. Visit our Thane
+                showroom near White House Furniture on NH-848
+                (Kalher&ndash;Kasheli). We deliver silk, wool, imported, and
+                custom carpets across Thane, Hiranandani Estate, Mulund &amp;
+                Mumbai at direct factory rates.
               </p>
               <div className="about-btn">
                 <Link href="/about/" className="tl-primary-btn white-btn">
@@ -71,6 +75,8 @@ export default function HomeAbout() {
               <img
                 src="/assets/img/rooms/bhadohi-loom-workshop.jpg"
                 alt="Bhadohi Carpet Weaving Loom"
+                width={640}
+                height={520}
                 loading="lazy"
               />
             </div>

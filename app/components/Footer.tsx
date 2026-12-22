@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
+import BrandCrest from "./BrandCrest";
 
 export default function Footer() {
   const waUrl = getWhatsAppUrl("Hello Bhadohi Carpet Centre");
@@ -20,10 +21,7 @@ export default function Footer() {
                 <div className="footer-logo">
                   <Link href="/" className="custom-brand-logo">
                     <span className="brand-crest">
-                      <img
-                        src="/assets/img/logo/bhadohi-emblem.svg"
-                        alt="Bhadohi Carpet Centre Crest"
-                      />
+                      <BrandCrest size={48} />
                     </span>
                     <span className="brand-wordmark">
                       <span className="brand-main text-white">Bhadohi</span>

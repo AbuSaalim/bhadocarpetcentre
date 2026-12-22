@@ -48,7 +48,13 @@ export default function HistoryCarousel() {
           <SwiperSlide key={item.year}>
             <div className="history-item">
               <div className="history-img">
-                <img src={item.img} alt={item.year} loading="lazy" />
+                <img
+                  src={item.img}
+                  alt={item.year}
+                  width={340}
+                  height={240}
+                  loading="lazy"
+                />
               </div>
               <div className="history-content">
                 <div className="circle"></div>

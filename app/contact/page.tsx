@@ -4,10 +4,9 @@ import ContactForm from "../components/contact/ContactForm";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title:
-    "Contact Bhadohi Carpet Centre Thane | Showroom Map NH-848 Near White House Furniture",
+  title: "Contact Bhadohi Carpet Centre | Thane NH-848 Showroom",
   description:
-    "Visit Bhadohi Carpet Centre showroom near White House Furniture, NH-848 Thane–Bhiwandi Road (Kalher–Kasheli Bridge, Thane 421302). Request home measurement visits & direct factory quotes.",
+    "Visit Bhadohi Carpet Centre near White House Furniture, NH-848 Kalher–Kasheli, Thane 421302. Book home measurements & direct factory quotes.",
   alternates: {
     canonical: "/contact/",
   },
@@ -29,11 +28,16 @@ export default function ContactPage() {
         <div className="container container-2">
           <div className="row section-heading-wrap w-100 ml-0">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">THANE SHOWROOM &amp; WORKSHOP</h4>
+                <span className="sub-heading">THANE SHOWROOM &amp; WORKSHOP</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -113,6 +117,8 @@ export default function ContactPage() {
                   <img
                     src="/assets/img/rooms/office-boardroom-carpet.jpg"
                     alt="Bhadohi Carpet Workshop"
+                    width={600}
+                    height={290}
                     loading="lazy"
                   />
                 </div>

@@ -69,11 +69,16 @@ export default function ArtisanSection() {
         <div className="container container-2">
           <div className="row section-heading-wrap fade-top">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">ARTISAN DISCIPLINES</h4>
+                <span className="sub-heading">ARTISAN DISCIPLINES</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -97,6 +102,8 @@ export default function ArtisanSection() {
                   ref={imgRef}
                   src={activeImg}
                   alt="Bhadohi Carpet Craftsmanship"
+                  width={420}
+                  height={500}
                   loading="lazy"
                 />
               </div>

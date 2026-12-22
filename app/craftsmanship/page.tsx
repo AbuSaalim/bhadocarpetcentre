@@ -4,10 +4,9 @@ import CraftsmanshipInteractive from "../components/craftsmanship/CraftsmanshipI
 import { getWhatsAppUrl } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title:
-    "Carpet Craftsmanship & Buyer Guide Thane | Silk vs Wool, Handmade vs Machine-Made",
+  title: "Weaving Art & Craftsmanship | Bhadohi Carpet Centre",
   description:
-    "Learn how to pick the best carpet for your Thane home: Kashmiri mulberry silk vs New Zealand wool, pit-loom weaving, knot density (up to 400 KPSI), and direct factory savings.",
+    "Discover Bhadohi pit-loom weaving, mulberry silk vs New Zealand wool purity, up to 400 KPSI knot density & 40%–60% direct factory savings.",
   alternates: {
     canonical: "/craftsmanship/",
   },
@@ -30,16 +29,26 @@ export default function CraftsmanshipPage() {
       <section className="skill-section skill-inner bg-grey pt-130 pb-130 overflow-hidden">
         <div className="skill-text">BHADOHI</div>
         <div className="shape-1">
-          <img src="/assets/img/shapes/skill-shape-1.png" alt="shape" />
+          <img
+            src="/assets/img/shapes/skill-shape-1.png"
+            alt="shape"
+            width={220}
+            height={220}
+          />
         </div>
         <div className="container container-2">
           <div className="row section-heading-wrap">
             <div className="shape">
-              <img src="/assets/img/shapes/section-heading.png" alt="shape" />
+              <img
+                src="/assets/img/shapes/section-heading.png"
+                alt="shape"
+                width={480}
+                height={120}
+              />
             </div>
             <div className="col-lg-4 col-md-12">
               <div className="section-heading mb-0">
-                <h4 className="sub-heading">CARPET BUYER&apos;S GUIDE</h4>
+                <span className="sub-heading">CARPET BUYER&apos;S GUIDE</span>
               </div>
             </div>
             <div className="col-lg-8 col-md-12">
@@ -144,6 +153,8 @@ export default function CraftsmanshipPage() {
                 <img
                   src="/assets/img/rooms/bhadohi-loom-workshop.jpg"
                   alt="Bhadohi Loom Craftsmanship"
+                  width={600}
+                  height={460}
                   loading="lazy"
                   style={{
                     borderRadius: "6px",
@@ -159,12 +170,17 @@ export default function CraftsmanshipPage() {
 
       <section className="newsletter-section bg-white pt-130 pb-130 overflow-hidden">
         <div className="bg-shape">
-          <img src="/assets/img/shapes/newsletter-shape.png" alt="shape" />
+          <img
+            src="/assets/img/shapes/newsletter-shape.png"
+            alt="shape"
+            width={600}
+            height={300}
+          />
         </div>
         <div className="container">
           <div className="newsletter-wrap text-center">
             <div className="section-heading text-center align-items-center mb-4">
-              <h4 className="sub-heading">HAVE A CUSTOM WEAVE REQUIREMENT?</h4>
+              <span className="sub-heading">HAVE A CUSTOM WEAVE REQUIREMENT?</span>
               <h2 className="section-title">
                 Consult Directly With Our <span>Master Weavers</span>
               </h2>

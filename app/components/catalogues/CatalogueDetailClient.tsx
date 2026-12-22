@@ -227,6 +227,8 @@ export default function CatalogueDetailClient({
                           <img
                             src={design.img}
                             alt={`${catalogue.name} - ${design.code}`}
+                            width={420}
+                            height={280}
                             loading="lazy"
                             style={{
                               width: "100%",
