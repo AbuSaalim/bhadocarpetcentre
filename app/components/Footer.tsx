@@ -108,11 +108,35 @@ export default function Footer() {
           <div className="col-lg-3 col-md-6">
             <div className="footer-widget">
               <div className="footer-address">
+                {SITE_CONFIG.phones.map((phone) => (
+                  <a
+                    key={phone.tel}
+                    className="number"
+                    href={`tel:${phone.tel}`}
+                    style={{
+                      display: "block",
+                      fontSize: "clamp(17px, 1.45vw, 22px)",
+                      marginBottom: "8px",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
+                    <i
+                      className="fa-solid fa-phone me-2"
+                      style={{ color: "#CAA05C", fontSize: "15px" }}
+                    ></i>
+                    {phone.display}
+                  </a>
+                ))}
                 <a
                   className="number"
                   href={waUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  style={{
+                    display: "block",
+                    fontSize: "clamp(17px, 1.45vw, 22px)",
+                    marginBottom: "10px",
+                  }}
                 >
                   <i className="fa-brands fa-whatsapp text-success me-1"></i>{" "}
                   WhatsApp Us

@@ -74,6 +74,13 @@ const STRUCTURED_DATA_GRAPH = {
       logo: `${SITE_CONFIG.domain}/assets/img/logo/bhadohi-emblem.png`,
       image: `${SITE_CONFIG.domain}/assets/img/rooms/hall-living-silk.jpg`,
       telephone: SITE_CONFIG.phoneDisplay || "+91-98200-00000",
+      contactPoint: SITE_CONFIG.phones.map((phone) => ({
+        "@type": "ContactPoint",
+        telephone: phone.tel,
+        contactType: "customer service",
+        areaServed: "IN",
+        availableLanguage: ["English", "Hindi"],
+      })),
       email: SITE_CONFIG.email,
       hasMap: SITE_CONFIG.thaneShowroom.mapUrl,
       priceRange: "₹₹ - ₹₹₹₹",

@@ -9,10 +9,23 @@ export const SITE_CONFIG = {
   shortName: "Bhadohi",
   tagline: "Carpet Centre",
   domain: "https://www.bhadohicarpetcentre.in",
-  email: "info@bhadohicarpetcentre.in",
+  email: "kaifraza1011@gmail.com",
   // Update whatsappNumber with country code (e.g., "9198XXXXXXXX") when ready
   whatsappNumber: "919702031429",
   phoneDisplay: "+91 97020 31429",
+  secondaryPhoneDisplay: "+91 88877 90032",
+  phones: [
+    {
+      display: "+91 97020 31429",
+      tel: "+919702031429",
+      whatsapp: "919702031429",
+    },
+    {
+      display: "+91 88877 90032",
+      tel: "+918887790032",
+      whatsapp: "918887790032",
+    },
+  ],
   thaneShowroom: {
     short: "Near White House Furniture, NH-848, Kalher–Kasheli, Thane 421302",
     full: "Near White House Furniture, NH-848 (Thane–Bhiwandi Road), Kalher–Kasheli Bridge, Thane - 421302",

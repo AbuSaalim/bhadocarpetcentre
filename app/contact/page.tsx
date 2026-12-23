@@ -87,6 +87,19 @@ export default function ContactPage() {
 
                   <div className="request-item white-content">
                     <span>Direct Contact &amp; Home Visit (Thane)</span>
+                    {SITE_CONFIG.phones.map((phone) => (
+                      <a
+                        key={phone.tel}
+                        href={`tel:${phone.tel}`}
+                        style={{ fontWeight: 600, marginBottom: "4px" }}
+                      >
+                        <i
+                          className="fa-solid fa-phone me-1"
+                          style={{ color: "#CAA05C", fontSize: "13px" }}
+                        ></i>{" "}
+                        {phone.display}
+                      </a>
+                    ))}
                     <a
                       href={visitWa}
                       target="_blank"

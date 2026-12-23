@@ -149,6 +149,12 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 <i className="fas fa-map-marker-alt"></i>
                 <p>{SITE_CONFIG.thaneShowroom.short}</p>
               </li>
+              {SITE_CONFIG.phones.map((phone) => (
+                <li key={phone.tel}>
+                  <i className="fas fa-phone"></i>
+                  <a href={`tel:${phone.tel}`}>{phone.display}</a>
+                </li>
+              ))}
               <li>
                 <i className="fab fa-whatsapp"></i>
                 <a href={waUrl} target="_blank" rel="noopener noreferrer">
