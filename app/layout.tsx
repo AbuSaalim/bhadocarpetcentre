@@ -27,7 +27,11 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/assets/img/favicon.png",
+    icon: [
+      { url: "/assets/img/favicon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/assets/img/favicon.svg",
+    apple: "/assets/img/favicon.svg",
   },
   openGraph: {
     type: "website",
