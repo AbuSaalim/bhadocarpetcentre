@@ -104,8 +104,8 @@ const STRUCTURED_DATA_GRAPH = {
       },
       geo: {
         "@type": "GeoCoordinates",
-        latitude: 19.26848,
-        longitude: 73.03682,
+        latitude: 19.2320833,
+        longitude: 73.0076111,
       },
       areaServed: ["Thane", "Mumbai", "Navi Mumbai", "Bhiwandi", "Bhadohi", "India"],
       sameAs: [SITE_CONFIG.thaneShowroom.mapUrl, SITE_CONFIG.domain],

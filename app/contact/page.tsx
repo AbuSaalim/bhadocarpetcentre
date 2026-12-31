@@ -207,13 +207,13 @@ export default function ContactPage() {
             }}
           >
             <iframe
-              src="https://maps.google.com/maps?q=19.26848,73.03682&z=16&output=embed"
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d5150.406980364667!2d73.00761109999999!3d19.232083300000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDEzJzU1LjUiTiA3M8KwMDAnMjcuNCJF!5e1!3m2!1sen!2sin!4v1798746609623!5m2!1sen!2sin"
               width="100%"
               height="460"
               style={{ border: 0, display: "block" }}
               allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
               title="Bhadohi Carpet Centre Thane Showroom Map"
             ></iframe>
           </div>
